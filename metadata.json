@@ -1,0 +1,5 @@
+{
+  "name": "River Crossing Explorer",
+  "description": "An interactive physics simulation for MYP5 students to visualize relative motion, vector addition, and resultant velocity using a boat crossing a river.",
+  "requestFramePermissions": []
+}
